@@ -1,0 +1,6 @@
+ragenv/
+__pycache__/
+.env
+data/
+*.pyc
+RAG_systems/
